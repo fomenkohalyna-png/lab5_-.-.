@@ -120,5 +120,5 @@ def main():
     explain_status(finished_pid, status)
 
 
-if name == "main":
+if __name__ == "__main__":
     main()
